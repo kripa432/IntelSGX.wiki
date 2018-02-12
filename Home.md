@@ -5,7 +5,8 @@ Intel SGX is for Application to secure it's data and prevent it's modification e
 In the next section we are going to look for installation of SGX SDK and running first SGX program.
 ## Installation
 Step 1: Enable SGX in bios from "software controlled" to "enabled".
-step 2: As per https://download.01.org/intel-sgx/linux-2.1/docs/Intel_SGX_Installation_Guide_Linux_2.1_Open_Source.pdf
+step 2: As per following link 
+https://download.01.org/intel-sgx/linux-2.1/docs/Intel_SGX_Installation_Guide_Linux_2.1_Open_Source.pdf
         Install specified dependencies and SGX driver, psw and sdk.
 step 3: Install Eclipe Mars1
 Step 4: Install SGX plugin for SGX
