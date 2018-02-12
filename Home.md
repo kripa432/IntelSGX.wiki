@@ -16,11 +16,14 @@ Step 4: Install SGX plugin for SGX
 
 Step 5: Follow instruction from Help>Help contacts>Intel SGX
 
-step 6: If you are running in simulation mode or simulation debug, you need to provide library
+step 6: If you are running in simulation mode or simulation debug, you need to provide library, if using hardware 
+       skip this step.
 
       a) right click on project>run configuration>c/c++ Application>environments
 
       b) click new, "LD_LIBRARY_PATH" in name, "/home/username/path/to/sgxsdk/lib64" in Value
+
+step 8: Don't use release or Hardware release mode as it require enclave to signed by Intel or two step key signing.
 
 step 7: right click on project and build
 
